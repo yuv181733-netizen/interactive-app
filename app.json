@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "TaskFlow Interactive",
+    "slug": "taskflow-interactive",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "backgroundColor": "#F4F7FB"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.example.taskflowinteractive"
+    },
+    "android": {
+      "package": "com.example.taskflowinteractive"
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
